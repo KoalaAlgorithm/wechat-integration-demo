@@ -1,0 +1,50 @@
+# 后端服务监听端口配置。
+server:
+  # 后端服务端口。
+  port: 8081
+
+# Spring 主配置。
+spring:
+  # 应用基础信息配置。
+  application:
+    # 应用名称，默认也作为 Nacos 服务名。
+    name: wechat-backend-service
+  # 配置导入能力。
+  config:
+    # 从 Nacos 读取与应用同名的 yaml 配置；optional 表示读取失败也可启动。
+    import: optional:nacos:${spring.application.name}.${spring.cloud.nacos.config.file-extension}
+
+  # Spring Cloud 配置。
+  cloud:
+    # Nacos 相关配置。
+    nacos:
+      # Nacos 服务地址，支持环境变量覆盖。
+      server-addr: ${NACOS_SERVER_ADDR:127.0.0.1:8848}
+      # Nacos 用户名，支持环境变量覆盖。
+      username: ${NACOS_USERNAME:nacos}
+      # Nacos 密码，支持环境变量覆盖。
+      password: ${NACOS_PASSWORD:nacos}
+      # 服务发现（注册中心）配置。
+      discovery:
+        # 是否启用服务发现功能。
+        enabled: true
+        # 是否启用服务注册。
+        register-enabled: true
+        # 注册到 Nacos 的服务名。
+        service: ${spring.application.name}
+        # 注册分组，默认 DEFAULT_GROUP。
+        group: ${NACOS_DISCOVERY_GROUP:DEFAULT_GROUP}
+        # 注册命名空间，默认空字符串。
+        namespace: ${NACOS_NAMESPACE:}
+      # 配置中心配置。
+      config:
+        # 是否启用 Nacos 配置中心。
+        enabled: true
+        # 配置文件后缀类型。
+        file-extension: yaml
+        # 配置分组，默认 DEFAULT_GROUP。
+        group: ${NACOS_CONFIG_GROUP:DEFAULT_GROUP}
+        # 配置命名空间，默认空字符串。
+        namespace: ${NACOS_NAMESPACE:}
+        # 是否启用配置自动刷新。
+        refresh-enabled: true

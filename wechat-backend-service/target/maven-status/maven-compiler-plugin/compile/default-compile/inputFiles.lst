@@ -1,0 +1,7 @@
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\controller\ChatRecordController.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\dto\ChatRecordRequest.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\dto\IngestResponse.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\dto\ParsedChatRecord.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\handler\GlobalExceptionHandler.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\service\ChatRecordParseService.java
+D:\IdeaCode\wechat-integration-demo\wechat-backend-service\src\main\java\com\example\backend\WechatBackendServiceApplication.java

@@ -1,0 +1,7 @@
+com\example\backend\dto\ParsedChatRecord.class
+com\example\backend\service\ChatRecordParseService.class
+com\example\backend\controller\ChatRecordController.class
+com\example\backend\WechatBackendServiceApplication.class
+com\example\backend\handler\GlobalExceptionHandler.class
+com\example\backend\dto\ChatRecordRequest.class
+com\example\backend\dto\IngestResponse.class

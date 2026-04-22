@@ -1,0 +1,5 @@
+com\example\agent\config\BackendProperties.class
+com\example\agent\controller\AssistantController.class
+com\example\agent\dto\ChatRecordDto.class
+com\example\agent\service\JsonForwardService.class
+com\example\agent\WechatAgentAssistantApplication.class

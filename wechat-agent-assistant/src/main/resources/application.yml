@@ -1,0 +1,18 @@
+# 应用监听端口配置。
+server:
+  # 发送端服务端口。
+  port: 8080
+
+# Spring 相关基础配置。
+spring:
+  # 应用元数据配置。
+  application:
+    # 应用名称，用于日志和注册标识。
+    name: wechat-agent-assistant
+
+# 发送端自定义后端目标配置。
+backend:
+  # 后端服务基础地址。
+  base-url: http://localhost:8081
+  # 后端接收接口路径。
+  ingest-path: /api/chat-records/ingest
